@@ -1,0 +1,8 @@
+paddleocr
+paddlepaddle
+opencv-python
+pdf2image
+numpy
+rapidfuzz
+ultralytics
+Pillow
