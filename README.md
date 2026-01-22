@@ -83,4 +83,4 @@ When a field cannot be reliably extracted, the system returns null instead of gu
 Signature and stamp detection use heuristic rules and can be extended using vision models.
 
 🏁 Conclusion
-This project demonstrates a practical and explainable Document AI solution that converts unstructured invoices into structured data suitable for financial workflows.
+This project demonstrates a practical and explainable Document AI solution that converts unstructured invoices into structured data suitable for financial workflows."# intelligent-document-ai" 
